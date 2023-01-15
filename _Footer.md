@@ -1,7 +1,0 @@
-- [安装TMBot](安装TMBot)
- - [部署环境](部署环境)
- - [下载TMBot](下载TMBot)
- - [安装TMBot](安装TMBot-son)
-  - [在LiteLoaderBDS中安装](在LiteLoaderBDS中安装)
- - [完成安装](完成安装)
-- [编写TMBot插件](编写TMBot插件)
